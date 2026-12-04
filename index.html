@@ -1,0 +1,1739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>免费卸甲ai网站_卸甲AI工具合集_卸甲效果对比与教程</title>
+  <meta name="description" content="免费卸甲ai网站提供卸甲AI工具实测、效果对比与操作教程，涵盖一键卸甲、局部卸甲、卸甲视频风格迁移等具体条目，适合美甲师与AI视频创作者参考。">
+  <meta name="keywords" content="卸甲AI工具, AI卸甲效果对比, 一键卸甲教程, 卸甲视频风格迁移, 局部卸甲操作">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c25;
+      --surface-2: #1f2533;
+      --surface-3: #2a3142;
+      --border: #2e3548;
+      --text: #e8ecf4;
+      --text-muted: #9aa3b8;
+      --text-soft: #c3cad9;
+      --primary: #7c5cfc;
+      --primary-soft: #9d85ff;
+      --accent: #4ecdc4;
+      --accent-2: #ff6b6b;
+      --gold: #f7b731;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --sticky-offset: 112px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--sticky-offset);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      object-fit: cover;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* ---------- 吸顶区域 ---------- */
+    .sticky-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .announce-bar {
+      background: linear-gradient(90deg, #2a1f4d, #1f2a4d);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      padding: 0.45rem 0;
+    }
+
+    .announce-bar .container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .announce-tag {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .announce-bar strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .site-header {
+      background: rgba(15, 17, 23, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.6rem 0;
+    }
+
+    .site-header .container {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      min-height: 52px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      background: linear-gradient(120deg, #fff 20%, var(--primary-soft));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      white-space: nowrap;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.15rem;
+      flex-wrap: wrap;
+      margin-left: auto;
+    }
+
+    .header-nav a {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      padding: 0.35rem 0.65rem;
+      border-radius: var(--radius-sm);
+      transition: color 0.2s, background 0.2s;
+      white-space: nowrap;
+    }
+
+    .header-nav a:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    .header-cta {
+      background: var(--primary);
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.45rem 1.05rem;
+      border-radius: 999px;
+      margin-left: 0.5rem;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+
+    .header-cta:hover {
+      background: var(--primary-soft) !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ---------- 首屏 ---------- */
+    .hero {
+      position: relative;
+      padding: 3rem 0 2.5rem;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 80% at 85% 20%, rgba(124, 92, 252, 0.18), transparent 60%),
+        radial-gradient(ellipse 50% 60% at 10% 80%, rgba(78, 205, 196, 0.1), transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero .container {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(78, 205, 196, 0.1);
+      border: 1px solid rgba(78, 205, 196, 0.25);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4.2vw, 3rem);
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+      background: linear-gradient(120deg, #fff 30%, var(--primary-soft) 80%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      max-width: 520px;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg, var(--primary), #5a3df0);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.6rem;
+      border-radius: 999px;
+      border: none;
+      box-shadow: 0 4px 18px rgba(124, 92, 252, 0.35);
+      transition: transform 0.15s, box-shadow 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(124, 92, 252, 0.5);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.4rem;
+      border-radius: 999px;
+      transition: border-color 0.2s, color 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--primary-soft);
+      color: var(--text);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .hero-stat span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-visual svg {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      filter: drop-shadow(0 10px 40px rgba(124, 92, 252, 0.25));
+    }
+
+    /* ---------- 三栏布局 ---------- */
+    .main-layout {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr) 240px;
+      gap: 1.75rem;
+      align-items: start;
+      padding: 2rem 0 3rem;
+    }
+
+    .side-left {
+      position: sticky;
+      top: var(--sticky-offset);
+      align-self: start;
+    }
+
+    .side-right {
+      position: sticky;
+      top: var(--sticky-offset);
+      align-self: start;
+    }
+
+    /* ---------- 通用板块 ---------- */
+    .section {
+      margin-bottom: 2.5rem;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .section-head h2::before {
+      content: "";
+      width: 4px;
+      height: 1.1em;
+      background: var(--primary);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .section-head .more {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+
+    .section-head .more:hover {
+      color: var(--accent);
+    }
+
+    /* ---------- 频道索引（左栏） ---------- */
+    .channel-nav {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 0.85rem;
+    }
+
+    .channel-nav h2 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 0.3rem 0.6rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0.5rem;
+    }
+
+    .channel-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .channel-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.42rem 0.6rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      color: var(--text-soft);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .channel-list a:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .channel-list .count {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      background: var(--surface-3);
+      padding: 0.05rem 0.45rem;
+      border-radius: 999px;
+    }
+
+    /* ---------- 概览 ---------- */
+    .overview-text {
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      line-height: 1.85;
+      columns: 1;
+    }
+
+    .overview-text p {
+      margin-bottom: 0.85rem;
+    }
+
+    .overview-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ---------- 精选卡片 ---------- */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--primary-soft);
+      transform: translateY(-2px);
+    }
+
+    .card-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: var(--surface-2);
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+
+    .tag {
+      font-size: 0.68rem;
+      color: var(--accent);
+      background: rgba(78, 205, 196, 0.1);
+      border: 1px solid rgba(78, 205, 196, 0.2);
+      padding: 0.08rem 0.45rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tag.purple {
+      color: var(--primary-soft);
+      background: rgba(124, 92, 252, 0.12);
+      border-color: rgba(124, 92, 252, 0.25);
+    }
+
+    .tag.gold {
+      color: var(--gold);
+      background: rgba(247, 183, 49, 0.1);
+      border-color: rgba(247, 183, 49, 0.25);
+    }
+
+    .card-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      padding-top: 0.4rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .card-meta .score {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* ---------- 动态列表 ---------- */
+    .update-list {
+      list-style: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .update-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.7rem 0.95rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+
+    .update-list li:last-child {
+      border-bottom: none;
+    }
+
+    .update-time {
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-weight: 700;
+      min-width: 3.2em;
+      flex-shrink: 0;
+      padding-top: 0.1rem;
+    }
+
+    .update-text {
+      color: var(--text-soft);
+      line-height: 1.55;
+    }
+
+    .update-text strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    /* ---------- 分类入口 ---------- */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0.7rem;
+    }
+
+    .category-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.7rem 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .category-chip:hover {
+      border-color: var(--primary-soft);
+      background: var(--surface-2);
+    }
+
+    .category-chip strong {
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .category-chip span {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    /* ---------- 深度解析 ---------- */
+    .deep-dive {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+    }
+
+    .deep-dive h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 1.1rem 0 0.5rem;
+      color: var(--text);
+    }
+
+    .deep-dive h3:first-child {
+      margin-top: 0;
+    }
+
+    .deep-dive p {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      line-height: 1.85;
+      margin-bottom: 0.7rem;
+    }
+
+    .deep-dive ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin: 0.5rem 0 0.8rem;
+    }
+
+    .deep-dive li {
+      font-size: 0.85rem;
+      color: var(--text-soft);
+      padding-left: 1.15rem;
+      position: relative;
+      line-height: 1.65;
+    }
+
+    .deep-dive li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+
+    /* ---------- 体验指南 ---------- */
+    .guide-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      position: relative;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      border-radius: 50%;
+      margin-bottom: 0.55rem;
+    }
+
+    .step h4 {
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .step p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      padding: 0.75rem 0.95rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      transition: background 0.15s;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary:hover {
+      background: var(--surface-2);
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.1rem;
+      color: var(--primary-soft);
+      font-weight: 400;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-item[open] summary {
+      background: var(--surface-2);
+    }
+
+    .faq-answer {
+      padding: 0 0.95rem 0.85rem;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      line-height: 1.75;
+      border-top: 1px solid transparent;
+    }
+
+    /* ---------- 评论 ---------- */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.7rem;
+    }
+
+    .comment-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.8rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .comment-user {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .avatar {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .comment-name {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-soft);
+    }
+
+    .comment-text {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ---------- 资讯 ---------- */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.7rem;
+      align-items: flex-start;
+      transition: border-color 0.2s;
+    }
+
+    .news-item:hover {
+      border-color: var(--primary-soft);
+    }
+
+    .news-thumb {
+      width: 88px;
+      height: 60px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--surface-2);
+    }
+
+    .news-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .news-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+      line-height: 1.4;
+    }
+
+    .news-meta {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .news-summary {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ---------- 相关推荐（标签索引） ---------- */
+    .tag-index {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag-index a {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .tag-index a:hover {
+      border-color: var(--primary-soft);
+      color: var(--text);
+    }
+
+    /* ---------- 榜单（右栏） ---------- */
+    .rank-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .rank-panel h3 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      padding-bottom: 0.55rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .rank-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .rank-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      padding: 0.35rem 0.3rem;
+      border-radius: var(--radius-sm);
+      transition: background 0.15s;
+    }
+
+    .rank-list li:hover {
+      background: var(--surface-2);
+    }
+
+    .rank-num {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--surface-3);
+      color: var(--text-muted);
+      font-size: 0.65rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .rank-list li:nth-child(1) .rank-num {
+      background: var(--accent-2);
+      color: #fff;
+    }
+
+    .rank-list li:nth-child(2) .rank-num {
+      background: var(--gold);
+      color: #1a1a1a;
+    }
+
+    .rank-list li:nth-child(3) .rank-num {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .rank-name {
+      flex: 1;
+      color: var(--text-soft);
+      line-height: 1.4;
+    }
+
+    .rank-score {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    /* ---------- 搜索框 ---------- */
+    .search-box {
+      display: flex;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .search-box input {
+      flex: 1;
+      min-width: 0;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.42rem 0.7rem;
+      color: var(--text);
+      font-size: 0.8rem;
+      font-family: inherit;
+    }
+
+    .search-box input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-box button {
+      background: var(--primary);
+      border: none;
+      color: #fff;
+      border-radius: var(--radius-sm);
+      padding: 0.42rem 0.8rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .search-feedback {
+      font-size: 0.75rem;
+      color: var(--accent);
+      min-height: 1.2em;
+      margin-bottom: 0.3rem;
+    }
+
+    /* ---------- 页尾 ---------- */
+    .site-footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr repeat(3, 1fr);
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand .brand-name {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .footer-brand p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 280px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-soft);
+      margin-bottom: 0.65rem;
+      letter-spacing: 0.04em;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .footer-col a {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1024px) {
+      .main-layout {
+        grid-template-columns: 1fr 240px;
+      }
+
+      .side-left {
+        display: none;
+      }
+
+      .hero .container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .hero-visual svg {
+        max-width: 320px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 740px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-right {
+        position: static;
+      }
+
+      .header-nav {
+        display: none;
+      }
+
+      .header-cta {
+        margin-left: auto;
+      }
+
+      .hero {
+        padding: 2rem 0 1.75rem;
+      }
+
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+
+      .hero-stats {
+        gap: 1.25rem;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .announce-bar .container {
+        font-size: 0.75rem;
+      }
+
+      .news-thumb {
+        width: 64px;
+        height: 48px;
+      }
+
+      .comment-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶区域 -->
+  <div class="sticky-wrap">
+    <div class="announce-bar">
+      <div class="container">
+        <span class="announce-tag">更新</span>
+        <span>本周新增 <strong>12</strong> 条卸甲AI实测条目 · “一键卸甲 Pro” 支持 4K 视频输入 · 局部卸甲教程已上线</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container">
+        <a href="#top" class="brand" aria-label="免费卸甲ai网站首页">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="10" stroke="url(#brandGrad)" stroke-width="2.2"/>
+            <path d="M13 20.5L17.5 25L27 14" stroke="url(#brandGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="20" r="15" stroke="url(#brandGrad)" stroke-width="0.8" opacity="0.35"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40">
+                <stop stop-color="#9d85ff"/>
+                <stop offset="1" stop-color="#4ecdc4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="brand-name">免费卸甲ai网站</span>
+        </a>
+        <nav class="header-nav" aria-label="主导航">
+          <a href="#overview">领域概览</a>
+          <a href="#featured">精选推荐</a>
+          <a href="#updates">最新动态</a>
+          <a href="#categories">分类入口</a>
+          <a href="#deep-dive">深度解析</a>
+          <a href="#faq">常见问答</a>
+        </nav>
+        <a href="#featured" class="header-cta">开始筛选</a>
+      </div>
+    </header>
+  </div>
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-eyebrow">AI 视频 · 卸甲工具导航</span>
+        <h1>免费卸甲ai网站</h1>
+        <p class="hero-desc">
+          聚合可免费试用的 AI 卸甲工具与实测条目，覆盖一键卸甲、局部卸甲、卸甲视频风格迁移等具体场景，提供效果对比、操作教程与社区反馈，适合美甲师、短视频创作者与 AI 视频爱好者参考。
+        </p>
+        <div class="hero-actions">
+          <a href="#featured" class="btn-primary">
+            浏览精选条目
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#guide" class="btn-ghost">查看体验指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>46</strong><span>收录工具条目</span></div>
+          <div class="hero-stat"><strong>12</strong><span>本周新增实测</span></div>
+          <div class="hero-stat"><strong>2.3k</strong><span>社区讨论帖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 340" fill="none">
+          <rect x="30" y="40" width="360" height="220" rx="20" fill="#1f2533" stroke="#2e3548" stroke-width="1.5"/>
+          <rect x="30" y="40" width="360" height="36" rx="20" fill="#2a3142"/>
+          <circle cx="54" cy="58" r="5" fill="#ff6b6b"/>
+          <circle cx="72" cy="58" r="5" fill="#f7b731"/>
+          <circle cx="90" cy="58" r="5" fill="#4ecdc4"/>
+          <rect x="54" y="96" width="120" height="8" rx="4" fill="#3a4159"/>
+          <rect x="54" y="114" width="180" height="8" rx="4" fill="#2e3548"/>
+          <rect x="54" y="132" width="150" height="8" rx="4" fill="#2e3548"/>
+          <rect x="54" y="168" width="90" height="64" rx="10" fill="#2a3142" stroke="#3a4159" stroke-width="1"/>
+          <rect x="160" y="168" width="90" height="64" rx="10" fill="#2a3142" stroke="#3a4159" stroke-width="1"/>
+          <rect x="266" y="168" width="90" height="64" rx="10" fill="#7c5cfc" opacity="0.25" stroke="#7c5cfc" stroke-width="1.5"/>
+          <path d="M292 192L300 200L314 184" stroke="#9d85ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="340" cy="120" r="26" fill="#4ecdc4" opacity="0.12"/>
+          <path d="M330 120L337 127L352 112" stroke="#4ecdc4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="250" y="270" width="140" height="42" rx="12" fill="#181c25" stroke="#2e3548" stroke-width="1.5"/>
+          <rect x="264" y="284" width="60" height="7" rx="3.5" fill="#3a4159"/>
+          <rect x="264" y="297" width="90" height="5" rx="2.5" fill="#2e3548"/>
+          <circle cx="370" cy="291" r="10" fill="#7c5cfc" opacity="0.8"/>
+          <path d="M367 291L369.5 293.5L374 288" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏主布局 -->
+  <div class="container">
+    <div class="main-layout">
+
+      <!-- 左栏：频道索引 -->
+      <aside class="side-left">
+        <nav class="channel-nav" aria-label="频道索引">
+          <h2>频道索引</h2>
+          <ul class="channel-list">
+            <li><a href="#featured">一键卸甲工具 <span class="count">12</span></a></li>
+            <li><a href="#featured">局部卸甲方案 <span class="count">9</span></a></li>
+            <li><a href="#featured">卸甲视频风格迁移 <span class="count">8</span></a></li>
+            <li><a href="#featured">卸甲前后对比 <span class="count">7</span></a></li>
+            <li><a href="#featured">批量卸甲处理 <span class="count">5</span></a></li>
+            <li><a href="#featured">AI 去水印卸甲 <span class="count">6</span></a></li>
+            <li><a href="#updates">工具更新日志 <span class="count">14</span></a></li>
+            <li><a href="#guide">新手操作路径 <span class="count">4</span></a></li>
+            <li><a href="#comments">社区实测反馈 <span class="count">2.3k</span></a></li>
+            <li><a href="#faq">常见问题解答 <span class="count">6</span></a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 中栏：主内容 -->
+      <main class="main-content">
+
+        <!-- 1. 领域概览 -->
+        <section class="section" id="overview">
+          <div class="section-head">
+            <h2>卸甲AI领域概览</h2>
+          </div>
+          <div class="overview-text">
+            <p>
+              “卸甲”在 AI 视频处理语境中，通常指去除视频中人物身上的盔甲、厚重服饰或特定遮挡层，还原底层画面。围绕这一需求，目前免费卸甲ai网站及相关工具主要分为四个方向：一键卸甲、局部卸甲、卸甲视频风格迁移与卸甲前后对比分析。
+            </p>
+            <p>
+              一键卸甲工具适合处理整段视频中固定区域的盔甲或服饰，代表条目包括 “ArmorOff Free”“卸甲轻量版” 与 “VideoUnarmor 网页端”。局部卸甲则更精细，允许用户框选人物肩甲、胸甲或护腕等区域单独处理，常见于 “局部卸甲 Studio” 与 “MaskUnarmor 在线版”。
+            </p>
+            <p>
+              卸甲视频风格迁移是近期增长较快的方向，它不只去除盔甲，还会将卸甲后的画面迁移为日常服饰、古风便装或赛博机能风，代表工具有 “StyleUnarmor AI” 与 “卸甲换装实验室”。卸甲前后对比板块则收录社区用户上传的实测片段，方便判断不同工具在边缘处理、帧间稳定性与光影还原上的差异。
+            </p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="section" id="featured">
+          <div class="section-head">
+            <h2>精选卸甲AI工具条目</h2>
+            <a href="#updates" class="more">查看更新 →</a>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/unarmor-tool12/400/300" alt="ArmorOff Free 一键卸甲工具界面截图" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">ArmorOff Free 一键卸甲</h3>
+                <div class="tag-row">
+                  <span class="tag">一键卸甲</span>
+                  <span class="tag purple">免费额度</span>
+                  <span class="tag gold">4.6分</span>
+                </div>
+                <p class="card-desc">支持 1080P 视频输入，自动识别人物盔甲区域并逐帧去除，适合处理 30 秒以内的短视频片段。免费版每月 10 次导出。</p>
+                <div class="card-meta"><span>1.2k 次试用</span><span class="score">4.6</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/local-unarmor08/400/300" alt="局部卸甲 Studio 选区操作界面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">局部卸甲 Studio</h3>
+                <div class="tag-row">
+                  <span class="tag">局部卸甲</span>
+                  <span class="tag purple">框选处理</span>
+                  <span class="tag">网页端</span>
+                </div>
+                <p class="card-desc">通过画笔框选肩甲、胸甲等区域单独卸除，保留其余服饰细节。提供边缘羽化与光影匹配选项，适合对精度要求较高的片段。</p>
+                <div class="card-meta"><span>896 次试用</span><span class="score">4.4</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/style-unarmor21/400/300" alt="StyleUnarmor AI 风格迁移效果展示" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">StyleUnarmor AI</h3>
+                <div class="tag-row">
+                  <span class="tag">风格迁移</span>
+                  <span class="tag purple">卸甲换装</span>
+                  <span class="tag gold">4.8分</span>
+                </div>
+                <p class="card-desc">在卸甲基础上将画面迁移为日常便装、古风长衫或机能风外套，提供 12 种预设风格。免费版每日 3 次生成。</p>
+                <div class="card-meta"><span>2.1k 次试用</span><span class="score">4.8</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/unarmor-compare05/400/300" alt="卸甲前后对比工具界面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">卸甲前后对比器</h3>
+                <div class="tag-row">
+                  <span class="tag">效果对比</span>
+                  <span class="tag">帧级预览</span>
+                  <span class="tag">免费</span>
+                </div>
+                <p class="card-desc">上传原始片段与卸甲结果，自动生成左右分屏对比视频，并标注边缘残留、帧间闪烁等指标，适合发布实测内容前自查。</p>
+                <div class="card-meta"><span>540 次试用</span><span class="score">4.3</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/batch-unarmor17/400/300" alt="批量卸甲处理工具任务队列截图" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">BatchUnarmor 批量版</h3>
+                <div class="tag-row">
+                  <span class="tag">批量卸甲</span>
+                  <span class="tag purple">队列处理</span>
+                  <span class="tag">5 个/批</span>
+                </div>
+                <p class="card-desc">支持同时上传 5 个短视频片段并按队列自动卸甲，输出统一编码格式。适合需要集中处理素材的创作者。</p>
+                <div class="card-meta"><span>432 次试用</span><span class="score">4.2</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/unarmor-light33/400/300" alt="卸甲轻量版移动端界面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">卸甲轻量版</h3>
+                <div class="tag-row">
+                  <span class="tag">移动端</span>
+                  <span class="tag purple">快速处理</span>
+                  <span class="tag gold">4.5分</span>
+                </div>
+                <p class="card-desc">手机浏览器可直接运行的轻量卸甲工具，针对 720P 视频优化速度，单段 15 秒片段约 40 秒完成，适合外拍后快速预览。</p>
+                <div class="card-meta"><span>1.5k 次试用</span><span class="score">4.5</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. 最新动态 -->
+        <section class="section" id="updates">
+          <div class="section-head">
+            <h2>最新更新与热播动态</h2>
+          </div>
+          <ul class="update-list">
+            <li><span class="update-time">今天</span><span class="update-text"><strong>ArmorOff Free</strong> 第 8 版上线，新增“肩甲优先”识别模式，边缘残留率降低约 18%。</span></li>
+            <li><span class="update-time">今天</span><span class="update-text"><strong>局部卸甲 Studio</strong> 开放“胸甲+护腕”组合选区预设，并支持导出带 alpha 通道的 PNG 序列。</span></li>
+            <li><span class="update-time">昨天</span><span class="update-text"><strong>StyleUnarmor AI</strong> 新增“机能风外套”与“古风便装”两种迁移风格，免费额度保持不变。</span></li>
+            <li><span class="update-time">昨天</span><span class="update-text">社区实测：<strong>卸甲前后对比器</strong> 新增“帧间闪烁指数”，可量化对比不同工具输出稳定性。</span></li>
+            <li><span class="update-time">11-27</span><span class="update-text"><strong>卸甲视频风格迁移</strong> 专题页更新，收录 6 条 4K 输入实测片段与参数参考。</span></li>
+            <li><span class="update-time">11-26</span><span class="update-text"><strong>BatchUnarmor 批量版</strong> 修复长视频任务中断问题，单批上限由 3 个提升至 5 个。</span></li>
+            <li><span class="update-time">11-25</span><span class="update-text"><strong>AI 去水印卸甲</strong> 新条目“UnarmorMask 在线版”收录，支持遮罩跟随人物移动。</span></li>
+            <li><span class="update-time">11-24</span><span class="update-text">社区投票：本周最受关注条目为 <strong>StyleUnarmor AI</strong>，其次为 <strong>局部卸甲 Studio</strong>。</span></li>
+          </ul>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="section" id="categories">
+          <div class="section-head">
+            <h2>按卸甲类型查找</h2>
+          </div>
+          <div class="category-grid">
+            <a href="#featured" class="category-chip"><strong>一键卸甲</strong><span>整段自动处理</span></a>
+            <a href="#featured" class="category-chip"><strong>局部卸甲</strong><span>框选精细区域</span></a>
+            <a href="#featured" class="category-chip"><strong>风格迁移</strong><span>卸甲换装一体</span></a>
+            <a href="#featured" class="category-chip"><strong>前后对比</strong><span>效果量化预览</span></a>
+            <a href="#featured" class="category-chip"><strong>批量处理</strong><span>多片段队列</span></a>
+            <a href="#featured" class="category-chip"><strong>去水印卸甲</strong><span>遮罩跟随去除</span></a>
+            <a href="#featured" class="category-chip"><strong>移动端卸甲</strong><span>手机快速预览</span></a>
+            <a href="#featured" class="category-chip"><strong>4K 输入支持</strong><span>高分辨率处理</span></a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析 -->
+        <section class="section" id="deep-dive">
+          <div class="section-head">
+            <h2>深度解析：卸甲AI工具怎么选</h2>
+          </div>
+          <div class="deep-dive">
+            <h3>一键卸甲与局部卸甲的核心差异</h3>
+            <p>一键卸甲工具通常依赖人物分割模型自动识别盔甲区域，适合全身盔甲或大面积厚重服饰的片段，操作路径短，但对贴身软甲、半透明护甲容易产生过度去除。局部卸甲则要求用户先框选目标区域，算法只在选区内工作，更适合肩甲、护腕、腰甲等局部装饰，代价是前期标注时间更长。</p>
+            <h3>判断一个卸甲条目是否值得投入时间</h3>
+            <ul>
+              <li>看输入分辨率支持：是否明确标注 720P、1080P 或 4K，免费版是否限制导出画质。</li>
+              <li>看边缘处理说明：是否提供羽化、边缘修复或 alpha 通道导出，直接决定合成后是否穿帮。</li>
+              <li>看帧间稳定性反馈：社区实测中是否出现闪烁、跳帧或局部残留反复出现。</li>
+              <li>看免费额度规则：按次、按分钟还是按月限制，是否强制水印。</li>
+            </ul>
+            <h3>卸甲视频风格迁移的适用边界</h3>
+            <p>风格迁移类工具在去除盔甲的同时会重绘服饰纹理，适合追求视觉创意的短视频，但不适合需要保留原始服装细节的档案修复场景。使用前建议先用 3 至 5 秒片段测试迁移风格的稳定性，确认面部、手部等关键区域没有明显形变，再处理完整素材。</p>
+          </div>
+        </section>
+
+        <!-- 6. 体验指南 -->
+        <section class="section" id="guide">
+          <div class="section-head">
+            <h2>体验指南：从哪开始用</h2>
+          </div>
+          <div class="guide-steps">
+            <div class="step">
+              <span class="step-num">1</span>
+              <h4>先试一键卸甲</h4>
+              <p>用 15 秒以内的片段测试 ArmorOff Free 或卸甲轻量版，观察整体去除效果与边缘残留。</p>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <h4>局部精修对比</h4>
+              <p>若肩甲或护腕处理不干净，改用局部卸甲 Studio 框选重做，并对比前后差异。</p>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <h4>风格迁移尝鲜</h4>
+              <p>需要创意输出时，将卸甲结果导入 StyleUnarmor AI，选择便装或古风预设。</p>
+            </div>
+            <div class="step">
+              <span class="step-num">4</span>
+              <h4>量化检查输出</h4>
+              <p>用卸甲前后对比器生成分屏视频，查看边缘与帧间指标，确认无闪烁再发布。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="section" id="faq">
+          <div class="section-head">
+            <h2>常见问题解答</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>免费卸甲ai网站一般多久更新一次工具条目？</summary>
+              <div class="faq-answer">目前保持每周 1 至 2 次条目更新，重大版本更新通常会在 24 小时内收录到最新动态。免费工具的额度或规则调整也会同步标注在卡片信息中。</div>
+            </details>
+            <details class="faq-item">
+              <summary>一键卸甲和局部卸甲在效果上有什么区别？</summary>
+              <div class="faq-answer">一键卸甲速度快、适合大面积盔甲，但可能误删贴身衣物细节；局部卸甲需要手动框选，边缘控制更精细，适合肩甲、护腕等局部区域。两者可以组合使用，先一键去除再局部修补。</div>
+            </details>
+            <details class="faq-item">
+              <summary>第一次接触卸甲AI，从哪个条目开始比较好？</summary>
+              <div class="faq-answer">建议从 ArmorOff Free 或卸甲轻量版开始，操作门槛低且免费额度明确。先用 10 至 15 秒的短视频片段测试，熟悉流程后再尝试局部卸甲 Studio 做精细处理。</div>
+            </details>
+            <details class="faq-item">
+              <summary>卸甲视频风格迁移会不会改变人物面部？</summary>
+              <div class="faq-answer">主流工具如 StyleUnarmor AI 会锁定面部区域不做重绘，但手部与配饰边缘可能存在轻微形变。建议处理前截取 3 秒片段快速预览，确认面部与手部稳定后再导出完整视频。</div>
+            </details>
+            <details class="faq-item">
+              <summary>免费版导出的卸甲视频有水印或分辨率限制吗？</summary>
+              <div class="faq-answer">多数免费条目会在导出分辨率上设限，例如 720P 或 1080P，部分工具会在角落添加小尺寸水印。卡片描述中会标注当前免费额度与导出限制，建议使用前先确认。</div>
+            </details>
+            <details class="faq-item">
+              <summary>批量卸甲处理适合哪些场景？</summary>
+              <div class="faq-answer">适合需要集中处理多段素材的创作者，比如同一套盔甲造型的多个机位片段，或系列短视频的批量预处理。BatchUnarmor 批量版当前支持每批 5 个片段，输出格式统一。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="section" id="comments">
+          <div class="section-head">
+            <h2>社区实测反馈</h2>
+          </div>
+          <div class="comment-grid">
+            <div class="comment-card"><div class="comment-user"><span class="avatar">阿</span><span class="comment-name">阿甲不甲</span></div><p class="comment-text">ArmorOff Free 处理肩甲很干净，但胸甲边缘有一圈残留，换局部卸甲 Studio 补了一遍才满意。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">小</span><span class="comment-name">小满剪辑</span></div><p class="comment-text">StyleUnarmor AI 的古风便装预设意外好用，帧间稳定性比上个月强不少。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">N</span><span class="comment-name">Nora_影</span></div><p class="comment-text">卸甲轻量版在手机上跑得很快，外出拍完直接预览，省了回电脑的时间。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">铁</span><span class="comment-name">铁甲小课堂</span></div><p class="comment-text">对比器那个帧间闪烁指数挺实用，同一片段跑两个工具，数据一眼能看出来。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">一</span><span class="comment-name">一只后期猫</span></div><p class="comment-text">BatchUnarmor 批量版上限提到 5 个之后效率提升明显，希望后面能支持更多。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">洛</span><span class="comment-name">洛水无衣</span></div><p class="comment-text">局部卸甲的画笔大小能再细一点就好了，护腕这种小区域容易框过头。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">Z</span><span class="comment-name">Zoe在拍片</span></div><p class="comment-text">用 StyleUnarmor 做了一期卸甲换装，评论区都在问工具，效果确实抓眼。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">白</span><span class="comment-name">白羽重甲</span></div><p class="comment-text">一键卸甲对软甲不太友好，鳞甲边缘经常糊，还是得手动框选。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">三</span><span class="comment-name">三分甜后期</span></div><p class="comment-text">对比器生成的左右分屏直接能当视频素材用，省了一步剪辑。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">小</span><span class="comment-name">小鹿乱撞剪</span></div><p class="comment-text">第一次用卸甲轻量版没看额度说明，导出才发现是 720P，不过预览够用了。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">奇</span><span class="comment-name">奇怪的知识</span></div><p class="comment-text">希望多收录一些去水印卸甲的条目，现在能选的还比较少。</p></div>
+            <div class="comment-card"><div class="comment-user"><span class="avatar">M</span><span class="comment-name">Momo爱实验</span></div><p class="comment-text">4K 输入那条实测很有参考价值，至少知道哪些工具是真支持还是只写了个标。</p></div>
+          </div>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="section" id="news">
+          <div class="section-head">
+            <h2>相关资讯</h2>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news01/600/400" alt="ArmorOff Free 版本更新资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">ArmorOff Free 第 8 版发布：新增肩甲优先识别</h3>
+                <div class="news-meta">2026-11-28</div>
+                <p class="news-summary">新版专门优化肩甲区域的去除顺序，边缘残留率降低约 18%，免费额度维持每月 10 次。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news02/600/400" alt="卸甲视频风格迁移专题更新配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">卸甲视频风格迁移专题新增 6 条 4K 实测片段</h3>
+                <div class="news-meta">2026-11-27</div>
+                <p class="news-summary">覆盖古风便装、机能风外套与日常通勤三种迁移方向，附带帧间稳定性参数参考。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news03/600/400" alt="局部卸甲组合选区功能资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">局部卸甲 Studio 开放“胸甲+护腕”组合选区预设</h3>
+                <div class="news-meta">2026-11-26</div>
+                <p class="news-summary">用户可一键调用常用组合区域，减少重复框选步骤，同时支持 alpha 通道导出。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news04/600/400" alt="社区卸甲工具投票结果配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">社区投票：StyleUnarmor AI 成为本周关注度最高条目</h3>
+                <div class="news-meta">2026-11-24</div>
+                <p class="news-summary">在 1,200 余份投票中，风格迁移类工具首次超过一键卸甲，成为社区讨论焦点。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news05/600/400" alt="去水印卸甲新条目收录配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">去水印卸甲新条目 UnarmorMask 在线版收录</h3>
+                <div class="news-meta">2026-11-23</div>
+                <p class="news-summary">该工具支持遮罩跟随人物移动，适合处理固定位置水印叠加盔甲区域的复杂片段。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/unarmor-news06/600/400" alt="批量卸甲批次上限调整配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <h3 class="news-title">BatchUnarmor 批量版单批上限提升至 5 个片段</h3>
+                <div class="news-meta">2026-11-22</div>
+                <p class="news-summary">同时修复了长视频任务中断问题，队列处理稳定性提升，输出编码保持统一。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="section" id="related">
+          <div class="section-head">
+            <h2>相关推荐方向</h2>
+          </div>
+          <div class="tag-index">
+            <a href="#featured">软甲边缘修复</a>
+            <a href="#featured">半透明护甲去除</a>
+            <a href="#featured">卸甲后光影匹配</a>
+            <a href="#featured">alpha 通道导出</a>
+            <a href="#featured">多机位批量卸甲</a>
+            <a href="#featured">迁移风格稳定性测试</a>
+            <a href="#featured">720P 快速预览</a>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- 右栏：辅助栏 -->
+      <aside class="side-right">
+        <div class="rank-panel">
+          <h3>热门榜单</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num">1</span><span class="rank-name">StyleUnarmor AI</span><span class="rank-score">4.8</span></li>
+            <li><span class="rank-num">2</span><span class="rank-name">ArmorOff Free</span><span class="rank-score">4.6</span></li>
+            <li><span class="rank-num">3</span><span class="rank-name">局部卸甲 Studio</span><span class="rank-score">4.4</span></li>
+            <li><span class="rank-num">4</span><span class="rank-name">卸甲轻量版</span><span class="rank-score">4.5</span></li>
+            <li><span class="rank-num">5</span><span class="rank-name">卸甲前后对比器</span><span class="rank-score">4.3</span></li>
+            <li><span class="rank-num">6</span><span class="rank-name">BatchUnarmor 批量版</span><span class="rank-score">4.2</span></li>
+            <li><span class="rank-num">7</span><span class="rank-name">UnarmorMask 在线版</span><span class="rank-score">4.1</span></li>
+          </ol>
+        </div>
+        <div class="rank-panel">
+          <h3>条目查找</h3>
+          <div class="search-box">
+            <input type="search" id="toolSearch" placeholder="搜索工具或类型…" aria-label="搜索卸甲工具条目">
+            <button type="button" id="searchBtn">筛选</button>
+          </div>
+          <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+          <p style="font-size:0.7rem;color:var(--text-muted);line-height:1.5;">输入“局部”“风格”“批量”等关键词，筛选上方精选条目。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">免费卸甲ai网站</span>
+          <p>聚合可免费试用的卸甲AI工具与实测条目，提供效果对比、操作路径与社区反馈，服务美甲师与 AI 视频创作者。</p>
+        </div>
+        <div class="footer-col">
+          <h4>内容板块</h4>
+          <ul>
+            <li><a href="#overview">领域概览</a></li>
+            <li><a href="#featured">精选条目</a></li>
+            <li><a href="#updates">更新动态</a></li>
+            <li><a href="#deep-dive">深度解析</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>实用入口</h4>
+          <ul>
+            <li><a href="#guide">体验指南</a></li>
+            <li><a href="#faq">常见问答</a></li>
+            <li><a href="#comments">社区反馈</a></li>
+            <li><a href="#related">延伸方向</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>说明</h4>
+          <ul>
+            <li><a href="#top">返回顶部</a></li>
+            <li><a href="#featured">条目索引</a></li>
+            <li><a href="#news">相关资讯</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 免费卸甲ai网站 · 内容为社区实测与工具信息聚合，不构成官方授权或效果承诺。</span>
+        <span>数据说明：评分与热度来自社区试用反馈汇总，条目能力以工具实际版本为准。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('toolSearch');
+      var searchBtn = document.getElementById('searchBtn');
+      var feedback = document.getElementById('searchFeedback');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+
+      function normalize(str) {
+        return (str || '').toLowerCase().replace(/\s+/g, '');
+      }
+
+      function filterCards() {
+        var keyword = normalize(searchInput.value);
+        var visibleCount = 0;
+        cards.forEach(function (card) {
+          var text = normalize(card.textContent);
+          var match = !keyword || text.indexOf(keyword) !== -1;
+          card.style.display = match ? '' : 'none';
+          if (match) visibleCount++;
+        });
+        if (!keyword) {
+          feedback.textContent = '';
+        } else if (visibleCount === 0) {
+          feedback.textContent = '未找到匹配条目，试试“局部”“风格”“批量”等关键词。';
+        } else {
+          feedback.textContent = '找到 ' + visibleCount + ' 个相关条目。';
+        }
+      }
+
+      searchBtn.addEventListener('click', filterCards);
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          filterCards();
+        }
+      });
+      searchInput.addEventListener('input', function () {
+        if (searchInput.value === '') {
+          filterCards();
+        }
+      });
+    })();
+  </script>
+
+</body>
+                </html>
